@@ -28,7 +28,7 @@ Add to your app's `pubspec.yaml`:
 dependencies:
   skinsync_ui_kit:
     git:
-      url: https://github.com/<your-org>/skinsync_ui_kit.git
+      url: https://github.com/waleedaahmedd/skinsync-ui-kit.git
       ref: main
 ```
 
