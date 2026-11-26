@@ -42,7 +42,7 @@ class AppLoader extends StatelessWidget {
               child: CircularProgressIndicator(
                 value: value,
                 valueColor: const AlwaysStoppedAnimation(
-                  CustomColors.lightPurple,
+                  CustomColors.navy,
                 ),
               ),
             ),
