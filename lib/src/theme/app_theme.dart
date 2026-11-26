@@ -26,8 +26,8 @@ class AppTheme {
       ),
       scaffoldBackgroundColor: CustomColors.ivory,
       appBarTheme: AppBarTheme(
-        backgroundColor: Colors.white,
-        foregroundColor: Colors.white,
+        backgroundColor: CustomColors.white,
+        foregroundColor: CustomColors.darkGrey,
         titleTextStyle: TextStyle(
           fontFamily: CustomFonts.interFontFamily,
           package: CustomFonts.packageName,
@@ -41,16 +41,16 @@ class AppTheme {
         package: CustomFonts.packageName,
       ),
       textSelectionTheme: const TextSelectionThemeData(
-        cursorColor: CustomColors.lightPurple,
+        cursorColor: CustomColors.navy,
       ),
       progressIndicatorTheme: const ProgressIndicatorThemeData(
         color: CustomColors.white,
       ),
-      iconTheme: const IconThemeData(color: Colors.black54),
+      iconTheme: const IconThemeData(color: CustomColors.grey),
       checkboxTheme: CheckboxThemeData(
         materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
         visualDensity: VisualDensity.compact,
-        checkColor: const WidgetStatePropertyAll(Colors.white),
+        checkColor: const WidgetStatePropertyAll(CustomColors.white),
         fillColor: WidgetStateProperty.resolveWith<Color?>((
           Set<WidgetState> states,
         ) {
@@ -64,8 +64,8 @@ class AppTheme {
         style: ElevatedButton.styleFrom(
           padding: EdgeInsets.symmetric(vertical: context.h(19)),
           textStyle: CustomFonts.interWhite22w600,
-          backgroundColor: Colors.black,
-          foregroundColor: Colors.white,
+          backgroundColor: CustomColors.blackColor,
+          foregroundColor: CustomColors.white,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(context.r(50)),
           ),
@@ -84,15 +84,15 @@ class AppTheme {
         hintStyle: CustomFonts.interGrey15w400,
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(context.r(14)),
-          borderSide: const BorderSide(color: Color(0xffB5B5B5)),
+          borderSide: const BorderSide(color: CustomColors.textFeildBoaderColor),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(context.r(14)),
-          borderSide: const BorderSide(color: Color(0xffB5B5B5)),
+          borderSide: const BorderSide(color: CustomColors.navy),
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(context.r(14)),
-          borderSide: const BorderSide(color: Color(0xffB5B5B5)),
+          borderSide: const BorderSide(color: CustomColors.textFeildBoaderColor),
         ),
       ),
     );
@@ -104,46 +104,45 @@ class AppTheme {
       brightness: Brightness.dark,
       fontFamily: CustomFonts.interFontFamily,
       package: CustomFonts.packageName,
-      primarySwatch: Colors.blue,
-      primaryColor: Colors.blue[400],
-      scaffoldBackgroundColor: const Color(0xFF121212),
+      primaryColor: CustomColors.blue,
+      scaffoldBackgroundColor: CustomColors.navy,
       appBarTheme: const AppBarTheme(
-        backgroundColor: Color(0xFF1E1E1E),
-        foregroundColor: Colors.white,
+        backgroundColor: CustomColors.darkNavy,
+        foregroundColor: CustomColors.white,
         elevation: 1,
         centerTitle: true,
         titleTextStyle: TextStyle(
           fontFamily: CustomFonts.interFontFamily,
           package: CustomFonts.packageName,
-          color: Colors.white,
+          color: CustomColors.white,
         ),
       ),
       textTheme: const TextTheme(
         headlineLarge: TextStyle(
           fontFamily: CustomFonts.interFontFamily,
           package: CustomFonts.packageName,
-          color: Colors.white,
+          color: CustomColors.white,
           fontSize: 32,
           fontWeight: FontWeight.bold,
         ),
         bodyLarge: TextStyle(
           fontFamily: CustomFonts.interFontFamily,
           package: CustomFonts.packageName,
-          color: Colors.white,
+          color: CustomColors.white,
           fontSize: 16,
         ),
         bodyMedium: TextStyle(
           fontFamily: CustomFonts.interFontFamily,
           package: CustomFonts.packageName,
-          color: Colors.white70,
+          color: CustomColors.lightGrey,
           fontSize: 14,
         ),
       ),
-      iconTheme: const IconThemeData(color: Colors.white70),
+      iconTheme: const IconThemeData(color: CustomColors.lightGrey),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
-          backgroundColor: Colors.blue[400],
-          foregroundColor: Colors.white,
+          backgroundColor: CustomColors.blue,
+          foregroundColor: CustomColors.white,
           textStyle: const TextStyle(
             fontFamily: CustomFonts.interFontFamily,
             package: CustomFonts.packageName,
