@@ -94,7 +94,7 @@ class _CustomSearchFieldState extends State<CustomSearchField> {
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(context.r(30)),
-          borderSide: const BorderSide(color: CustomColors.purple),
+          borderSide: const BorderSide(color: CustomColors.navy),
         ),
         fillColor: Colors.white,
         filled: true,
